@@ -1,0 +1,22 @@
+{
+  "name": "campus-secondhand-market",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "拾集 —— 校园闲置物品交易小程序",
+  "workspaces": [
+    "apps/web"
+  ],
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "dev:api": "node --watch server/index.js",
+    "dev:web": "npm run dev --workspace apps/web",
+    "build": "npm run build --workspace apps/web",
+    "start": "node server/index.js",
+    "test": "node --test tests/*.test.js",
+    "seed": "node server/seed-cli.js --reset"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
